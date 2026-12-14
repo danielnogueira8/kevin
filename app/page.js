@@ -95,9 +95,9 @@ export default function Home() {
           <p className="eyebrow">About</p>
           <h2>Written by Kevin Kenneth Lau</h2>
           <p>
-            Customer marketing and advocacy leader at Freshworks. 16+ years
-            building post-sale growth engines at companies most teams want to
-            copy. The Customer Continuum is where I unpack what actually works.
+            16+ years in post-sale (Ex-Google, Marketo, Adobe, F5,
+            Freshworks). The Customer Continuum is where I unpack what actually
+            works.
           </p>
         </div>
       </section>
