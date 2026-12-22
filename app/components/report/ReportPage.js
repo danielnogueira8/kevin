@@ -319,7 +319,7 @@ export default function ReportPage({ report }) {
               <p className="eyebrow">The Customer Continuum</p>
               <h2>Get the next build free</h2>
               <p className="rp-closing-text">
-                I publish the playbooks behind all of this every Thursday, read by 1,100+ operators.
+                I publish the playbooks behind all of this every Thursday, read by 2,600+ operators.
               </p>
               <SubscribeForm />
               <p className="fine-print">Free. Unsubscribe anytime.</p>
